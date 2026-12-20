@@ -1,5 +1,5 @@
 // saari API calls ek hi jagah, taaki components saaf rahein
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://social-app-gzu9.onrender.com/api';
 
 async function request(path, { method = 'GET', body, token } = {}) {
   const res = await fetch(BASE + path, {
